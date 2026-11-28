@@ -7,7 +7,7 @@
 **A full-stack ticketing application built with Next.js, Django, PostgreSQL, Redis, and Docker.**
 
 **Status:** Active development · **Focus:** B2C ticket sales, B2B agency workflows, and reliable seat inventory
-
+**LINK:https://6mkljstd-3000.euw.devtunnels.ms/**
 </div>
 
 ---
